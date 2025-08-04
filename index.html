@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word & Work</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f2f2f2;
+      color: #333;
+    }
+
+    header {
+      background: #4a4aff;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+
+    .service-card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .service-card i {
+      font-size: 2rem;
+      color: #4a4aff;
+      margin-bottom: 0.8rem;
+    }
+
+    .service-card h3 {
+      margin-bottom: 0.5rem;
+      color: #4a4aff;
+    }
+
+    .service-card p {
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      background: #4a4aff;
+      color: white;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #3737cc;
+    }
+
+    .about {
+      padding: 2rem;
+      background: #fff;
+      text-align: center;
+    }
+
+    .about h2 {
+      color: #4a4aff;
+      margin-bottom: 1rem;
+    }
+
+    .about p {
+      max-width: 600px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    .samples {
+      padding: 2rem;
+      background: #ffffff;
+      text-align: center;
+    }
+
+    .samples h2 {
+      color: #4a4aff;
+      margin-bottom: 1rem;
+    }
+
+    .samples ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .samples li {
+      margin: 1rem 0;
+    }
+
+    .samples a {
+      color: #4a4aff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .samples a:hover {
+      text-decoration: underline;
+    }
+
+    .contact {
+      padding: 2rem;
+      background: #fff;
+      text-align: center;
+    }
+
+    .contact h2 {
+      margin-bottom: 1rem;
+      color: #4a4aff;
+    }
+
+    .contact form {
+      display: none;
+    }
+
+    .contact input,
+    .contact textarea {
+      width: 100%;
+      padding: 0.7rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .social-links {
+      margin-top: 2rem;
+    }
+
+    .social-links a {
+      color: #4a4aff;
+      margin: 0 0.5rem;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Word & Work</h1>
+    <p>خدمات كتابة وتصميم احترافية – by Moaaz</p>
+  </header>
+
+  <section class="services">
+    <div class="service-card">
+      <i class="fas fa-book"></i>
+      <h3>كتابة أبحاث</h3>
+      <p>أبحاث تعليمية وجامعية مكتوبة باحتراف وتسليم في وقت سريع.</p>
+      <a href="https://wa.me/201228276670?text=أرغب%20في%20طلب%20خدمة%20كتابة%20أبحاث" class="btn" target="_blank">اطلب الآن</a>
+    </div>
+    <div class="service-card">
+      <i class="fas fa-file-alt"></i>
+      <h3>تصميم CV احترافي</h3>
+      <p>سيرة ذاتية بشكل أنيق وجذاب لتقديم نفسك بأفضل صورة.</p>
+      <a href="https://wa.me/201228276670?text=أرغب%20في%20طلب%20تصميم%20سيرة%20ذاتية%20احترافية" class="btn" target="_blank">اطلب الآن</a>
+    </div>
+    <div class="service-card">
+      <i class="fas fa-chalkboard-teacher"></i>
+      <h3>باوربوينت تعليمي</h3>
+      <p>عروض تقديمية منظمة وواضحة للمدرسة أو الجامعة أو الشغل.</p>
+      <a href="https://wa.me/201228276670?text=أرغب%20في%20طلب%20باوربوينت%20تعليمي" class="btn" target="_blank">اطلب الآن</a>
+    </div>
+    <div class="service-card">
+      <i class="fas fa-file-word"></i>
+      <h3>ملفات Word احترافية</h3>
+      <p>تنسيق ملفات وورد بطريقة منظمة وجذابة حسب المطلوب.</p>
+      <a href="https://wa.me/201228276670?text=أرغب%20في%20طلب%20تنسيق%20ملف%20وورد%20احترافي" class="btn" target="_blank">اطلب الآن</a>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>My name is Moaaz. I offer professional writing and design services using Word and PowerPoint. I have solid experience in formatting research papers, preparing professional CVs, and creating educational presentations. My work is always organized, attractive, and delivered on time. Your goal is to get excellent work — and my goal is to deliver it with the highest quality.</p>
+  </section>
+
+  
+
+  <section class="contact" id="contact">
+    <h2>اطلب خدمتك الآن</h2>
+    <a class="btn" href="https://wa.me/201228276670?text=مرحبًا،%20أرغب%20في%20طلب%20خدمة%20من%20موقع%20Word%20&%20Work" target="_blank">راسلني على واتساب</a>
+
+    <div class="social-links">
+      <a href="https://wa.me/201228276670" target="_blank" title="واتساب"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>جميع الحقوق محفوظة &copy; 2025 - Word & Work by Moaaz</p>
+  </footer>
+</body>
+</html>
